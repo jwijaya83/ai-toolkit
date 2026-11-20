@@ -22,7 +22,7 @@ config:
         save_format: "safetensors"
         push_to_hub: false
       datasets:
-        - folder_path: "/media/justin-wijaya/7d3e3892-cb10-43b8-83b4-a35e3cdf9ab0/justin/Workspace/ai-toolkit/datasets/krea2/luciaMia"
+        - folder_path: "/media/justin-wijaya/7d3e3892-cb10-43b8-83b4-a35e3cdf9ab0/justin/Workspace/ai-toolkit/datasets/krea2/jasonNakata/gold"
           mask_path: null
           mask_min_value: 0.1
           default_caption: ""
@@ -61,7 +61,9 @@ config:
         force_first_sample: false
         disable_sampling: true
         dtype: "bf16"
-        diff_output_preservation: false
+        diff_output_preservation: true
+        diff_output_preservation_multiplier: 1
+        diff_output_preservation_class: "man"
         loss_type: "mse"
       logging:
         log_every: 1
