@@ -63,7 +63,7 @@ config:
         dtype: "bf16"
         diff_output_preservation: true
         diff_output_preservation_multiplier: 1
-        diff_output_preservation_class: "man"
+        diff_output_preservation_class: "woman"
         loss_type: "mse"
       logging:
         log_every: 1
